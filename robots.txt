@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sargon01.github.io/feuillets-site/sitemap.xml

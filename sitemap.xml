@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://sargon01.github.io/feuillets-site/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sargon01.github.io/feuillets-site/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sargon01.github.io/feuillets-site/fr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sargon01.github.io/feuillets-site/" />
+  </url>
+
+  <url>
+    <loc>https://sargon01.github.io/feuillets-site/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sargon01.github.io/feuillets-site/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sargon01.github.io/feuillets-site/fr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sargon01.github.io/feuillets-site/" />
+  </url>
+</urlset>
