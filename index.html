@@ -50,7 +50,7 @@
         <a class="button secondary" href="#candide">Try Candide</a>
         <a class="button secondary" href="https://github.com/Sargon01/Feuillets">View on GitHub</a>
       </div>
-      <p class="trust-line">Feuillets 4.1.0 · Obsidian 1.13+</p>
+      <p class="trust-line">Feuillets 4.1.1 · Obsidian 1.13+</p>
       <blockquote>Text before system.</blockquote>
     </section>
 
@@ -98,21 +98,42 @@
       <article class="workflow-step">
         <h3>A Binder for the manuscript you already have.</h3>
         <p>Keep your manuscript in real files and folders. Navigate its structure, isolate a folder, use split view, and open the scope you need without creating a parallel database.</p>
-        <details class="demo"><summary>Binder demonstration (GIF)</summary><img src="assets/feuillets-classeur.gif" alt="Organize a manuscript with the Feuillets Binder" loading="lazy"></details>
+        <figure class="demo" id="demo-binder">
+          <video controls playsinline preload="none" width="1440" height="900" poster="assets/4.1.1/en/binder-poster.png" aria-label="Organize the Binder" aria-describedby="description-binder">
+            <source src="assets/4.1.1/en/binder.mp4" type="video/mp4">
+            <source src="assets/4.1.1/en/binder.webm" type="video/webm">
+            <a href="assets/4.1.1/en/binder.mp4">Download the video (MP4)</a>
+          </video>
+          <figcaption id="description-binder">Open the split Binder, isolate the first part, and show the chapter headings.</figcaption>
+        </figure>
       </article>
 
       <article class="workflow-step">
         <h3>Several files. One continuous editor.</h3>
         <p>Open a folder, selection, or project as one continuous editable document. Sheet boundaries remain visible and protected, while every edit is written back to the corresponding source Markdown file.</p>
-        <details class="demo"><summary>Continuous demonstration (GIF)</summary><img src="assets/feuillets-continu.gif" alt="Write several Markdown files as one editable manuscript in Continuous mode" loading="lazy"></details>
+        <figure class="demo" id="demo-continuous">
+          <video controls playsinline preload="none" width="1440" height="900" poster="assets/4.1.1/en/continuous-poster.png" aria-label="Edit two chapters in Continuous" aria-describedby="description-continuous">
+            <source src="assets/4.1.1/en/continuous.webm" type="video/webm">
+            <source src="assets/4.1.1/en/continuous.mp4" type="video/mp4">
+            <a href="assets/4.1.1/en/continuous.mp4">Download the video (MP4)</a>
+          </video>
+          <figcaption id="description-continuous">Open two Candide chapters in Continuous, then find an edit in its source sheet.</figcaption>
+        </figure>
       </article>
 
       <article class="workflow-step">
         <h3>See the book. Shape it. Export it.</h3>
         <p>Read the paginated manuscript, adjust Composition and Layout, then export to Markdown, DOCX, EPUB, ODT, or desktop PDF.</p>
-        <details class="demo"><summary>Preview and Edition demonstration (GIF)</summary><img src="assets/feuillets-edition-apercu.gif" alt="Preview, compose and export a manuscript with Feuillets Edition" loading="lazy"></details>
+        <figure class="demo" id="demo-composition">
+          <video controls playsinline preload="none" width="1440" height="900" poster="assets/4.1.1/en/composition-poster.png" aria-label="Compose a paginated document" aria-describedby="description-composition">
+            <source src="assets/4.1.1/en/composition.mp4" type="video/mp4">
+            <source src="assets/4.1.1/en/composition.webm" type="video/webm">
+            <a href="assets/4.1.1/en/composition.mp4">Download the video (MP4)</a>
+          </video>
+          <figcaption id="description-composition">Select the template and scope, then check the footnotes in paginated Preview before export.</figcaption>
+        </figure>
       </article>
-      <p class="link-row">The demonstrations use Candide’s French text and labels from the recorded interface. <a href="https://github.com/Sargon01/Feuillets/blob/main/docs/COLLABORATIVE-REVIEW.md">Review before export</a></p>
+      <p class="link-row"><a href="https://github.com/Sargon01/Feuillets/blob/main/docs/COLLABORATIVE-REVIEW.md">Review before export</a></p>
     </section>
 
     <section class="shell section" id="notebook">
@@ -125,6 +146,14 @@
         <article><h3>From context to book</h3><p>Find project and folder Notebooks in the Notebooks tab. Add file cards, develop mind maps and convert ideas into manuscript or Research files. The project Binder Plan prepares the complete manuscript structure in the project Notebook before explicit application.</p></article>
       </div>
       <p class="link-row">Free notes, connections, styles, stacks, the Plan and mind maps work with native Canvas. Advanced Canvas remains an optional enhancement.</p>
+      <figure class="demo" id="demo-notebook">
+        <video controls playsinline preload="none" width="1440" height="900" poster="assets/4.1.1/en/notebook-poster.png" aria-label="Go from Notebook to manuscript" aria-describedby="description-notebook">
+          <source src="assets/4.1.1/en/notebook.mp4" type="video/mp4">
+          <source src="assets/4.1.1/en/notebook.webm" type="video/webm">
+          <a href="assets/4.1.1/en/notebook.mp4">Download the video (MP4)</a>
+        </video>
+        <figcaption id="description-notebook">Connect a note to a character card, then turn another idea into a Markdown sheet.</figcaption>
+      </figure>
       <a class="text-link" href="https://github.com/Sargon01/Feuillets/blob/main/docs/HOW-TO-NOTEBOOK.md">From a captured idea to manuscript →</a>
     </section>
 
@@ -154,6 +183,7 @@
         <p class="eyebrow">TRY IT FIRST</p>
         <h2>Discover Feuillets without touching your files.</h2>
         <p>Feuillets includes a complete Candide demo project. Open the plugin, choose the demo project, and explore a real manuscript before creating or converting anything of your own.</p>
+        <img class="candide-preview" src="assets/4.1.1/en/candide.png" width="1600" height="1000" alt="Candide’s first chapter in the Binder, Markdown editor, and paginated Preview." loading="lazy">
         <ol class="steps">
           <li><span>1</span>Install Feuillets</li>
           <li><span>2</span>Create the built-in Candide demo</li>

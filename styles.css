@@ -59,7 +59,6 @@ blockquote { margin: 38px 0 0; padding-left: 18px; border-left: 2px solid var(--
 .workflow-step:last-child { padding-bottom: 0; }
 .step-heading { margin-bottom: 16px; color: var(--accent); font-size: .78rem; font-weight: 700; letter-spacing: .12em; }
 .workflow-step p { margin-bottom: 28px; color: var(--muted); }
-.workflow-step img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 7px; background: var(--surface); box-shadow: 0 8px 26px rgba(29, 28, 25, .08); }
 .band { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: var(--surface); }
 .band .shell { padding-top: 92px; padding-bottom: 92px; }
 .steps { display: grid; gap: 14px; margin: 36px 0 28px; padding: 0; list-style: none; }
@@ -113,15 +112,17 @@ blockquote { margin: 38px 0 0; padding-left: 18px; border-left: 2px solid var(--
   padding: 8px 12px;
 }
 .skip-link:focus { transform: none; }
-.demo summary {
-  width: fit-content;
-  max-width: 100%;
-  color: var(--accent);
-  cursor: pointer;
-  font-weight: 650;
+.demo { margin: 24px 0; }
+.demo video, .candide-preview {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: var(--surface);
 }
-.demo summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
-.demo img { margin-top: 16px; }
+.demo figcaption { margin-top: 8px; color: var(--muted); font-size: .95rem; }
+.demo video:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
 #workflows { border-top: 1px solid var(--line); }
 #workflows article a { display: inline-block; }
 @media (prefers-reduced-motion: reduce) {
